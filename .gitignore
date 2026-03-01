@@ -52,7 +52,7 @@ doctrees/
 
 *.so
 
-
+.DS_Store
 
 
 
